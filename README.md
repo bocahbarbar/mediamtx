@@ -39,7 +39,9 @@ wget https://github.com/bluenviron/mediamtx/releases/download/v1.15.6/mediamtx_v
 # 3. Extract File
 
 ```
-tar -xvzf mediamtx_linux_amd64.tar.gz
+mkdir mediamtx
+tar -xvzf mediamtx_v1.15.6_linux_amd64.tar.gz -C mediamtx
+cd mediamtx
 ```
 
 File yang dihasilkan:
