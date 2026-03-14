@@ -31,7 +31,7 @@ https://github.com/bocahbarbar/mediamtx
 Unduh file terbaru:
 
 ```
-wget https://github.com/bluenviron/mediamtx/releases/latest/download/mediamtx_linux_amd64.tar.gz
+wget https://github.com/bluenviron/mediamtx/releases/download/v1.15.6/mediamtx_v1.15.6_linux_amd64.tar.gz
 ```
 
 ---
